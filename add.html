@@ -1,0 +1,8 @@
+<h3>Add Product</h3>
+
+<form name="productForm" ng-submit="addProduct()">
+    <input type="text" placeholder="Name" ng-model="product.name" required><br>
+    <input type="number" placeholder="Price" ng-model="product.price" required><br>
+    <input type="number" placeholder="Quantity" ng-model="product.quantity" required><br>
+    <button type="submit">Add Product</button>
+</form>

@@ -1,0 +1,21 @@
+<h3>Product List</h3>
+
+<input type="text" placeholder="Search" ng-model="searchText">
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Quantity</th>
+        <th>Action</th>
+    </tr>
+
+    <tr ng-repeat="p in products | filter:searchText">
+        <td>{{p.name}}</td>
+        <td>{{p.price}}</td>
+        <td>{{p.quantity}}</td>
+        <td>
+            <button ng-click="deleteProduct($index)">Delete</button>
+        </td>
+    </tr>
+</table>
